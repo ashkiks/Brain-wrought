@@ -1,0 +1,9 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: brain-wrought-backend
+
+server:
+    port: 8081
+

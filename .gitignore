@@ -1,0 +1,50 @@
+# Maven / Spring Boot build
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Frontend build & dependencies
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.npm-cache/
+Frontend/.vite/
+Frontend/*.log
+
+# IDE / editors
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# STS / Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
